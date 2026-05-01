@@ -1,0 +1,85 @@
+.foot-sec {
+    background-color: #050505;
+    color: #e0e0e0;
+}
+.foot-title {
+    color: #00ffcc;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+.foot-header {
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.foot-sec li {
+    list-style: none;
+    margin-bottom: 12px;
+}
+.foot-sec a {
+    text-decoration: none;
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+.foot-sec a:hover {
+    color: #00ffcc;
+}
+.social-icons ul {
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+}    
+.social-icons li i {
+    font-size: 1.3rem;
+    color: #e0e0e0;
+    transition: 0.4s;
+    cursor: pointer;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+.social-icons li i:hover {
+    color: #bf00ff;
+    transform: scale(1.2);
+}
+.foot-sec .form-control {
+    background-color: #121212;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 5px 0 0 5px;
+}
+.foot-sec button {
+    background-color: #00ffcc;
+    color: #000;
+    border: none;
+    font-weight: 700;
+    padding: 8px 20px;
+    border-radius: 0 5px 5px 0;
+    transition: 0.3s;
+}
+.foot-sec button:hover {
+    background-color: #bf00ff;
+    color: #fff;
+}
+.foot-copy {
+    font-size: 0.85rem;
+    color: #666;
+}
+.but-foot {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+

@@ -1,0 +1,88 @@
+.prod-sec {
+    background-color: #050505;
+    min-height: 100vh;
+}
+.prod-sec .sec-title {
+    color: #00ffcc;
+    text-align: center;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 50px;
+}
+.marquee-container {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 15px 0;
+}
+.marquee-container span {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.marquee-container i {
+    color: #00ffcc;
+    margin-left: 40px;
+    margin-right: 10px;
+}
+.product-card {
+    background: #111 !important;
+    border: 1px solid #222 !important;
+    border-radius: 15px !important;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    height: 100%;
+}
+.product-card:hover {
+    transform: translateY(-10px);
+    border-color: #bf00ff !important;
+}
+.product-card img {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+    transition: 0.5s;
+}
+.product-card:hover img {
+    transform: scale(1.05);
+}
+.card-body {
+    padding: 25px;
+    text-align: left;
+}
+.card-title {
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.card-price {
+    color: #00ffcc; 
+    font-weight: 800;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+.card-para {
+    color: #999;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    height: 45px;
+    overflow: hidden;
+}
+.prod-btn {
+    width: 100%;
+    background: transparent;
+    color: #fff;
+    border: 2px solid #bf00ff;
+    padding: 10px;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.prod-btn:hover {
+    background: #bf00ff;
+}
